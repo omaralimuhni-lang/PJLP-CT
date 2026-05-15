@@ -7060,7 +7060,7 @@
 
         
         const App = () => {
-            const GAS_URL = "https://script.google.com/macros/s/AKfycbx3sJ7Rd7oj3raOBGlM4LkYf7CIQsj7C8yP7ijuf903BbbIUtFkC-0jVx4MmQIwHkHoYA/exec"; 
+            const GAS_URL = "https://script.google.com/macros/s/AKfycbwq1XXBBWlUyf_LZmDdwF132F0UA5lGstgWey8DQ5x8bjAtM4PnosihPE3QZXR4XrpqjA/exec"; 
 
             const loadCache = (key, defaultVal) => { try { const c = localStorage.getItem('pjlp_cache_' + key); return c ? JSON.parse(c) : defaultVal; } catch(e) { return defaultVal; } };
 
@@ -7220,6 +7220,7 @@
 
             let myTabs = [];
     
+            let myTabs = [];
             const userTabs = [ { name: 'Absensi', icon: 'fa-clipboard-user' }, { name: 'Riwayat Absensi', icon: 'fa-clock-rotate-left' }, { name: 'Laporan Kerja', icon: 'fa-briefcase' }, { name: 'Laporan CRM Internal', icon: 'fa-handshake' }, { name: 'Foto Edit', icon: 'fa-images' }, { name: 'Ngobrol', icon: 'fa-comments' }, { name: 'Pengajuan Cuti', icon: 'fa-calendar-alt' }, { name: 'Gaji PJLP', icon: 'fa-money-bill-wave' }, { name: 'Jadwal Kerja', icon: 'fa-calendar-days' }, { name: 'Dokumen Saya', icon: 'fa-folder-open' }, { name: 'Bank Sampah', icon: 'fa-recycle' }, { name: 'Penilaian', icon: 'fa-star' }, { name: 'Paguyuban', icon: 'fa-users' }, { name: 'Informasi', icon: 'fa-bullhorn' }, { name: 'Kelompok Kerja', icon: 'fa-users-viewfinder' }, { name: 'Profil Saya', icon: 'fa-id-badge' } ];
             if (currentUser) {
                 if (currentUser.role === 'admin') myTabs = ADMIN_FEATURES;
